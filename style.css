@@ -1,0 +1,119 @@
+* {
+ margin: 0;
+ padding: 0;
+ box-sizing: border-box;
+}
+
+body {
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ height: 100vh;
+ background-color: #111111;
+}
+
+.clockContiner {
+ width: 350px;
+ height: 350px;
+ border-radius: 50%;
+ font-size: 30px;
+ font-weight: bold;
+ color: white;
+ box-shadow: 0 0 25px #4dcdb1;
+}
+
+.twelve {
+ position: absolute;
+ left: 49%;
+}
+
+.three {
+ position: absolute;
+ left: 60%;
+ top: 48%;
+}
+
+.nine {
+ position: absolute;
+ top: 48%;
+
+}
+
+.six {
+ position: absolute;
+ top: 68%;
+ left: 50%;
+}
+
+.lineClock {
+ display: flex;
+ width: 100%;
+ height: 100%;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+}
+
+
+.lineClock::before {
+ content: ' ';
+ width: 25px;
+ height: 25px;
+ background-color: rgb(245, 117, 117);
+ border-radius: 50%;
+ margin-bottom: 238px;
+ z-index: 4;
+}
+
+.lineClock .minutes {
+ width: 5px;
+ height: 90px;
+ background-color: white;
+ position: absolute;
+ bottom: 50%;
+ border-radius: 50% 50% 0 0;
+ transform-origin: bottom center;
+}
+
+.lineClock .houre {
+ width: 5px;
+ background-color: white;
+ position: absolute;
+ bottom: 50%;
+ border-radius: 50% 50% 0 0;
+ transform-origin: bottom center;
+ height: 70px;
+ transform: rotate(30deg);
+}
+
+.lineClock .seconads {
+ width: 5px;
+ background-color: wheat;
+ position: absolute;
+ bottom: 50%;
+ border-radius: 50% 50% 0 0;
+ transform-origin: bottom center;
+ height: 100px;
+ transform: rotate(270deg);
+}
+
+.img1 {
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ margin-top: 70px;
+}
+
+@media (max-width: 412px) {
+ .three {
+  position: absolute;
+  left: 86%;
+  top: 48%;
+ }
+
+ .six {
+  position: absolute;
+  top: 65%;
+  left: 50%;
+ }
+}
